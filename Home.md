@@ -9,6 +9,8 @@ For more information about Simulator X and its concepts visit [http://www.hci.un
 ## Table of contents
 - [Getting started](#TOC_gettingStarted)
 	- [Setting up the environment](#TOC_settingUpTheEnvironment)
+		- [Protégé](#TOC_protege)
+
 - [References](#TOC_references)
 
 <a name="TOC_gettingStarted"></a>
@@ -16,6 +18,10 @@ For more information about Simulator X and its concepts visit [http://www.hci.un
 
 <a name="TOC_settingUpTheEnvironment"></a>
 ### Setting up the environment
+
+<a name="TOC_protege"></a>
+#### Protégé
+To work on the ontology it is recommended to use [Protégé](http://protege.stanford.edu/).
 
 <a name="TOC_references"></a>
 ## References
