@@ -21,7 +21,9 @@ For more information about Simulator X and its concepts visit [http://www.hci.un
 
 <a name="TOC_protege"></a>
 #### Protégé
-To work on the ontology it is recommended to use [Protégé](http://protege.stanford.edu/).
+1. Download and install the latest version of [Protégé](http://protege.stanford.edu/),
+3. open Protégé,
+2. install the *Pellet Reasoner Plug-in* (*File → Check for plugins…*)
 
 <a name="TOC_references"></a>
 ## References
